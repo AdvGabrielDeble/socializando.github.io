@@ -1,5 +1,5 @@
 {
-  "version": "2026-11-23",
+  "version": "2026-12-01",
   "policy": "A arte-fonte aprovada não pode ser redesenhada, recortada, recolorida ou reinterpretada. Quando a entrega web exigir otimização, a cópia publicada deve preservar integralmente a composição e as dimensões, documentar a origem e o SHA-256 e permanecer imutável após aprovação.",
   "artworks": [
     {
@@ -97,8 +97,20 @@
       "mime_type": "image/webp",
       "event_date": "2026-11-28",
       "status": "user-supplied-original-2026-11-23"
+    },
+    {
+      "experience_key": "fabrica-de-inventores-kids",
+      "source_filename": "INVENTORES KIDS.webp",
+      "target_path": "assets/oficinas/fabrica-de-inventores-kids-2026-12-05.webp",
+      "sha256": "50877165db0dd4fc0b9ca4b60b06be25b93beeaa43873e0c66bb38bc5790d950",
+      "bytes": 254644,
+      "width": 1122,
+      "height": 1402,
+      "mime_type": "image/webp",
+      "event_date": "2026-12-05",
+      "status": "user-supplied-original-verified-2026-12-01"
     }
   ],
   "preview_bundle": "Socializando_V4.6.0_Preview_Oficinas_Integradas.zip",
-  "notes": "Oficinas de 14, 21 e 28 de novembro: artes JPEG originais fornecidas pelo usuário, publicadas sem recorte nem recompressão; três turmas independentes no banco e preços específicos por turma. Manter histórico anterior e status arquivado. Fábrica de Inventores 05/12: original JPEG sem alterações, 10 vagas, 8 anos+, 14h-16h e R$55. Preservar as demais oficinas. Robótica 28/11/2026 adicionada como turma distinta (14h-16h, R$60, 10 vagas, a partir de 8 anos), com arte WebP original enviada pelo usuário. Não alterar turma 05/12."
+  "notes": "Oficinas de 14, 21 e 28 de novembro: artes JPEG originais fornecidas pelo usuário, publicadas sem recorte nem recompressão; três turmas independentes no banco e preços específicos por turma. Manter histórico anterior e status arquivado. Fábrica de Inventores 05/12: original JPEG sem alterações, 10 vagas, 8 anos+, 14h-16h e R$55. Preservar as demais oficinas. Robótica 28/11/2026 adicionada como turma distinta (14h-16h, R$60, 10 vagas, a partir de 8 anos), com arte WebP original enviada pelo usuário. Não alterar turma 05/12. Turma Kids 05/12/2026: arte WebP original, de 5 a 8 anos, 8 vagas; nova experiência independente da Robótica original arquivada."
 }
