@@ -20,6 +20,7 @@ on:
       - feature/fabrica-de-inventores-2026-12-05
       - feature/oficinas-novembro-2026
       - feature/inventores-2026-11-28-robotica
+      - feature/fabrica-de-inventores-kids-2026-12-05
   workflow_dispatch:
 
 jobs:
