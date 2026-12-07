@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-01",
+  "version": "2026-12-07",
   "policy": "A arte-fonte aprovada não pode ser redesenhada, recortada, recolorida ou reinterpretada. Quando a entrega web exigir otimização, a cópia publicada deve preservar integralmente a composição e as dimensões, documentar a origem e o SHA-256 e permanecer imutável após aprovação.",
   "artworks": [
     {
@@ -109,8 +109,20 @@
       "mime_type": "image/webp",
       "event_date": "2026-12-05",
       "status": "user-supplied-original-verified-2026-12-01"
+    },
+    {
+      "experience_key": "oficina-de-gloss",
+      "source_filename": "GLOSS.webp",
+      "target_path": "assets/oficinas/oficina-gloss-2026-12-12.webp",
+      "sha256": "1064a30d0697d3812daccfd710686c62d9c0eb57b369011eb8f578ef498dec65",
+      "bytes": 215578,
+      "width": 1122,
+      "height": 1402,
+      "mime_type": "image/webp",
+      "event_date": "2026-12-12",
+      "status": "user-supplied-original-verified-2026-12-07"
     }
   ],
   "preview_bundle": "Socializando_V4.6.0_Preview_Oficinas_Integradas.zip",
-  "notes": "Oficinas de 14, 21 e 28 de novembro: artes JPEG originais fornecidas pelo usuário, publicadas sem recorte nem recompressão; três turmas independentes no banco e preços específicos por turma. Manter histórico anterior e status arquivado. Fábrica de Inventores 05/12: original JPEG sem alterações, 10 vagas, 8 anos+, 14h-16h e R$55. Preservar as demais oficinas. Robótica 28/11/2026 adicionada como turma distinta (14h-16h, R$60, 10 vagas, a partir de 8 anos), com arte WebP original enviada pelo usuário. Não alterar turma 05/12. Turma Kids 05/12/2026: arte WebP original, de 5 a 8 anos, 8 vagas; nova experiência independente da Robótica original arquivada."
+  "notes": "Oficinas de 14, 21 e 28 de novembro: artes JPEG originais fornecidas pelo usuário, publicadas sem recorte nem recompressão; três turmas independentes no banco e preços específicos por turma. Manter histórico anterior e status arquivado. Fábrica de Inventores 05/12: original JPEG sem alterações, 10 vagas, 8 anos+, 14h-16h e R$55. Preservar as demais oficinas. Robótica 28/11/2026 adicionada como turma distinta (14h-16h, R$60, 10 vagas, a partir de 8 anos), com arte WebP original enviada pelo usuário. Não alterar turma 05/12. Turma Kids 05/12/2026: arte WebP original, de 5 a 8 anos, 8 vagas; nova experiência independente da Robótica original arquivada. Nova Oficina de Gloss em 12/12/2026, 14h–15h45, 8 vagas, R$60, idade mínima mantida em 7 anos; arte WebP original fornecida pelo usuário, independente de Gloss 28/11, sem alterações."
 }
